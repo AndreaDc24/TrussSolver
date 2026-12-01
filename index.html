@@ -4,6 +4,8 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TrussSolver · Banco di calcolo</title>
 <link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#00806f">
+<link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-192.png">
 </head>
 <body>
 <header><div class="brand"><svg viewBox="0 0 42 36" width="38" height="34" aria-hidden="true"><path d="M4 29 18 5l19 24H4l20-10" fill="none" stroke="#00806f" stroke-width="3"/><g fill="#00806f"><circle cx="4" cy="29" r="3.3"/><circle cx="18" cy="5" r="3.3"/><circle cx="37" cy="29" r="3.3"/></g></svg>Truss<span>Solver</span></div><i class="divider"></i><span class="head-sub" data-t="Analisi strutturale 2D">Analisi strutturale 2D</span><div class="head-actions"><select id="language" class="language" aria-label="Lingua · Language"><option value="it">Italiano</option><option value="en">English</option></select><button id="open"><i data-icon="folder"></i> <span data-t="Apri">Apri</span></button><button id="save"><i data-icon="save"></i> <span data-t="Salva">Salva</span></button></div><input hidden type="file" id="file" accept=".json,application/json"></header>
@@ -28,4 +30,5 @@
 </main>
 <footer class="site-foot"><span data-t="TrussSolver è gratuito per tutti.">TrussSolver è gratuito per tutti.</span> <a href="https://www.paypal.com/paypalme/mattiagottiii" target="_blank" rel="noopener" data-t="Se ti è stato utile, offrimi un caffè ☕">Se ti è stato utile, offrimi un caffè ☕</a></footer>
 <script src="src/i18n.js"></script><script src="src/solver.js"></script><script src="src/examples.js"></script><script src="src/numbers.js"></script><script src="src/drawing.js"></script><script src="src/section.js"></script><script src="src/report.js"></script><script src="src/navigation.js"></script><script src="src/app.js"></script>
+<script>if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js');</script>
 </body></html>
